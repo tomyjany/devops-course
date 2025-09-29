@@ -1,0 +1,15 @@
+link to chatgpt conversation:
+https://chatgpt.com/share/68dac3e1-6790-8005-a42a-66b2afde1825
+
+Motivation reason: Saved me time and effort, because I do not really no javasscript well. also helped me find the bugs
+
+For writing the docker compose and dockerfile I mostly realied on online sources and my own experience.
+
+LLM did some mistakes in incorectly assuming some things.. but that is given by the fact I never provided the full context of this assignement, I would guess that it would hvae no problem oneshotting the whole thing if it had the full context.
+
+How did I use it in workflow:
+1. I did the design
+2. I did the structure of the folders and containers
+3. I thought about the needed implementation (functions, endpoints, etc)
+4 I used LLM to do the implementation of some language specific parts (mainly javascript)
+5. I used LLM to find bugs in the code.

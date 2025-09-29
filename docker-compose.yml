@@ -1,0 +1,22 @@
+services:
+  service1:
+    build: Service1/
+    ports: 
+      - "8199:80"
+    networks:
+      - app_network
+    volumes:
+      - ./vstorage:/vstorage
+  service2:
+    build: Service2/
+    networks:
+      - app_network
+    volumes:
+      - ./vstorage:/vstorage
+  storage:
+    build: Storage/
+    networks:
+      - app_network
+networks:
+  app_network:
+    driver: bridge

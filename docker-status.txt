@@ -1,0 +1,9 @@
+CONTAINER ID   IMAGE                          COMMAND                  CREATED       STATUS       PORTS                                     NAMES
+0f0ab7899976   containers-exercise-service2   "docker-entrypoint.s…"   2 hours ago   Up 2 hours                                             containers-exercise-service2-1
+8c2f3739220e   containers-exercise-service1   "fastapi run main.py…"   2 hours ago   Up 2 hours   0.0.0.0:8199->80/tcp, [::]:8199->80/tcp   containers-exercise-service1-1
+5cb7b09e96fb   containers-exercise-storage    "fastapi run main.py…"   2 hours ago   Up 2 hours                                             containers-exercise-storage-1
+NETWORK ID     NAME                              DRIVER    SCOPE
+73cc822cc792   containers-exercise_app_network   bridge    local
+4b2cfb2f3f72   containers-exercise_default       bridge    local
+fdfc9fa53c77   host                              host      local
+98f39a5ff555   none                              null      local
